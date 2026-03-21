@@ -66,6 +66,6 @@ gem "simple_form", "~> 5.4"
 
 gem "tailwindcss-rails", "~> 4.4"
 
-gem "ruby_llm", "~> 1.12"
+gem "ruby_llm", "~> 1.14"
 
 gem "dotenv", groups: [ :development, :test ]
